@@ -1,0 +1,34 @@
+
+- BootStrap in react app
+- Font Awesome in react app
+- Props and Childred
+- Conditional Rendering
+  - && (and) operator   bool_expr && output
+    output will be rendered if condition is true otherwise no content will be rendered
+  - conditional operator (bool_Expr) ? output1 : output2
+    output-1 will be rendered if condition is true otherwise output-2 will be rendered
+- List Components and concept of key in it
+- Event Handling in details
+   - Event Handling - simple
+   - Event Bubbling
+   - Event Stop Propagation
+  -  Event target and Event currentTarget
+  -  Parent and Grand Parent of Event Target
+  -  Closest of Event Target
+- State Management - Component Level 
+   - concept of state in react
+   - react hooks
+   - useState hook    
+- Controlled Forms / Controlled Components
+
+   
+  
+
+
+   
+
+
+
+
+        
+        
